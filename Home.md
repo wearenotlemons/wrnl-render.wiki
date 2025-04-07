@@ -9,11 +9,11 @@ The WRNL Volunteer Attendance Portal WebApp displays attendance information for 
 
 ## Backend
 - **Platform:** Google Sheets  
-- **Details:** Attendance data and volunteer hour records are stored and managed in Google Sheets. This backend solution leverages the ease of use and accessibility of Google Sheets for data storage and manipulation.
+- **Details:** Volunteer information, attendance data and volunteer hour records are stored and managed in Google Sheets. This backend solution leverages the ease of use and accessibility of Google Sheets for data entry, storage and manipulation.
 
 ## Github Integration
-- **Image Assets:** All image assets required by the portal are hosted on GitHub, ensuring they are managed in a centralized repository.
-- **URL Redirect:** GitHub also provides a URL redirect to the Google Apps Script where the portal is hosted, serving as a bridge between the GitHub repository and the live application.
+- **Image Assets:** as Google Apps Script and Google Drive do not support direct image hosting.
+- **URL Redirect:** GitHub also provides a URL redirect to the Google Apps Script where the portal is hosted.
 
 ## Website Link
 - **Access the Portal:** [its-kenneth.github.io/wearenotlemons](its-kenneth.github.io/wearenotlemons)
