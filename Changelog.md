@@ -1,0 +1,26 @@
+# WRNL Volunteer Attendance Portal WebApp - Change Log
+
+## Overview
+This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp. It provides a log of updates, bug fixes, and new features.
+
+## Change Log
+
+### 7 April 2025
+- **Feature:** User Interface and User Experience Enhancements
+  1. Integrated a header image into the website, hosted on GitHub.
+  2. Disabled the submit button during the data loading process to prevent user interaction and visually indicate that attendance information is being processed.
+  3. Enabled the use of the Enter key to submit user input, in addition to the existing functionality of clicking the submit button
+  4. Standardised the display of output names to proper case formatting, enhancing readability and consistency.
+
+- **Feature:** URL Redirect
+  1. Implemented a URL redirect using a GitHub Pages link to seamlessly redirect users to the longer Google Apps Script URL
+
+
+### 6 April 2025
+- **Bug fix: Resolved issues related to duplicate and missing records.** 
+  1. Performed a comprehensive cleanup of the database (extraneous whitespace, incomplete/inconsistent name entries).
+  2. Cross-referenced the current database with the legacy database to ensure all participant entries are accurately recorded.
+
+- **Feature:** Initial Version of the WebApp
+  1. Migrated attendance data for Sessions 11 and 12 into the current database.
+  2. Developed the frontend using Google Apps Script with JavaScript and HTML. 
