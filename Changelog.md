@@ -17,7 +17,7 @@ This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp
 
 
 ### 6 April 2025
-- **Bug fix: Resolved issues related to duplicate and missing records.** 
+- **Bug fix:** Resolved issues related to duplicate and missing records. 
   1. Performed a comprehensive cleanup of the database (extraneous whitespace, incomplete/inconsistent name entries).
   2. Cross-referenced the current database with the legacy database to ensure all participant entries are accurately recorded.
 
