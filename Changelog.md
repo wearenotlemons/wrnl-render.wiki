@@ -7,8 +7,8 @@ This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp
 
 ### 11 April 2025
 - **Update:** Transferred GitHub Repository Ownership and Updated URL
-  - Transferred ownership of the GitHub repository to the WRNL GitHub account.
-  - Updated all relevant links to reflect the new URL redirect link.
+  1. Transferred ownership of the GitHub repository to the WRNL GitHub account.
+  2. Updated all relevant links to reflect the new URL redirect link.
 
 ### 7 April 2025
 - **Feature:** User Interface and User Experience Enhancements
