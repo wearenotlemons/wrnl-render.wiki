@@ -5,6 +5,14 @@ This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp
 
 ## Change Log
 
+### 12 April 2025
+- **Major Update:** New Version of WebApp (v2)
+  1. Refined Google Apps Script to function as an API server.
+  2. Migrated frontend and backend code from Google Apps Script to GitHub.
+  3. Refactored HTML file to shift backend JavaScript functions into Python functions, separated into a distinct file.
+  4. Implemented Python Flask to power the web application.
+  5. Deployed the web application on Render.
+
 ### 11 April 2025
 - **Update:** Transferred GitHub Repository Ownership and Updated URL
   1. Transferred ownership of the GitHub repository to the WRNL GitHub account.
@@ -26,6 +34,6 @@ This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp
   1. Performed a comprehensive cleanup of the database (extraneous whitespace, incomplete/inconsistent name entries).
   2. Cross-referenced the current database with the legacy database to ensure all participant entries are accurately recorded.
 
-- **Feature:** Initial Version of the WebApp
+- **Feature:** Initial Version of the WebApp (v1)
   1. Migrated attendance data for Sessions 11 and 12 into the current database.
   2. Developed the frontend using Google Apps Script with JavaScript and HTML. 
