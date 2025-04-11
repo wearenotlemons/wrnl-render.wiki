@@ -16,4 +16,4 @@ The WRNL Volunteer Attendance Portal WebApp displays attendance information for 
 - **URL Redirect:** GitHub also provides a URL redirect to the Google Apps Script where the portal is hosted.
 
 ## Website Link
-- **Access the Portal:** [its-kenneth.github.io/wearenotlemons](https://its-kenneth.github.io/wearenotlemons)
+- **Access the Portal:** [https://wearenotlemons.github.io/](https://wearenotlemons.github.io/)
