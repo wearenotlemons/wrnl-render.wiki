@@ -12,7 +12,7 @@ This page tracks the changes made to the WRNL Volunteer Attendance Portal WebApp
   3. Refactored HTML file to shift backend JavaScript functions into Python functions, separated into a distinct file.
   4. Implemented Python Flask to power the web application.
   5. Deployed the web application on Render.
-- **Miscellaneous:** Added a favicon to improve site branding and user experience.
+- **Miscellaneous:** Added a favicon to improve site branding.
 
 ### 11 April 2025
 - **Update:** Transferred GitHub Repository Ownership and Updated URL
